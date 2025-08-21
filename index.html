@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Contraseñas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Generador de Contraseñas</h1>
+    
+    <label for="longitud">Longitud:</label>
+    <input type="number" id="longitud" value="12" min="4" max="32">
+
+    <button onclick="generar()">Generar Contraseña</button>
+
+    <input type="text" id="resultado" readonly>
+    <button onclick="copiar()">Copiar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
